@@ -1,0 +1,142 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    line-height: 1.6;
+    color: #2b2b2b;
+    background-color: #fdf6e3; /* cream retro */
+}
+
+/* Container */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Navigation */
+.navbar {
+    background: #8b4513; /* coklat kayu */
+    border-bottom: 4px solid #5a2e0e;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+}
+
+.nav-logo a {
+    font-size: 28px;
+    font-weight: bold;
+    font-family: 'Courier New', monospace;
+    color: #ffdd99;
+    text-decoration: none;
+    text-shadow: 1px 1px #000;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #fdf6e3;
+    font-weight: 600;
+    transition: color 0.3s ease;
+    font-family: 'Courier New', monospace;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #ffd700; /* emas retro */
+}
+
+/* Hero Section */
+.hero {
+    padding: 80px 0;
+    background: linear-gradient(135deg, #fceabb 0%, #f8b500 100%);
+    display: flex;
+    align-items: center;
+    min-height: 600px;
+    border-bottom: 6px solid #8b4513;
+}
+
+.hero-title {
+    font-size: 3rem;
+    align-items: center;
+    align-content: center;
+    font-weight: 700;
+    color: #5a2e0e;
+    margin-bottom: 20px;
+    line-height: 1.2;
+    font-family: 'Georgia', serif;
+    text-shadow: 2px 2px #fdf6e3;
+}
+
+.hero-subtitle {
+    font-size: 1.2rem;
+    align-content: center;
+    align-items: center;
+    color: #2b2b2b;
+    margin-bottom: 30px;
+    font-style: italic;
+}
+
+.btn {
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 0; /* retro kotak */
+    font-weight: bold;
+    border: 3px solid #5a2e0e;
+    background: #ffdd99;
+    color: #2b2b2b;
+    font-family: 'Courier New', monospace;
+    transition: all 0.2s ease;
+}
+
+.btn:hover {
+    background: #5a2e0e;
+    color: #ffdd99;
+}
+
+/* Cards / Features */
+.feature-card {
+    text-align: center;
+    padding: 30px 20px;
+    border: 3px solid #5a2e0e;
+    border-radius: 0;
+    background: #fff8dc; /* kertas retro */
+    transition: transform 0.2s ease;
+    font-family: 'Georgia', serif;
+}
+
+.feature-card:hover {
+    transform: scale(1.02);
+    background: #ffe4b5;
+}
+
+/* Footer */
+.footer {
+    background: #5a2e0e;
+    color: #ffdd99;
+    text-align: center;
+    padding: 20px 0;
+    font-family: 'Courier New', monospace;
+    border-top: 4px solid #8b4513;
+}
